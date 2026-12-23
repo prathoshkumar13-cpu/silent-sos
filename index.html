@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" class="light" style="color-scheme: light only;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light only" />
+    <meta name="supported-color-schemes" content="light" />
+    <meta name="description" content="A quiet, discreet mobile-first tool to send an emergency SOS message with your reason and current location." />
+    <meta name="theme-color" content="#EEF4FC" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Silent Emergency Communication</title>
+    <script>
+      try {
+        document.documentElement.classList.remove('dark');
+        document.documentElement.classList.add('light');
+        document.documentElement.style.colorScheme = 'light only';
+        localStorage.removeItem('silent-sos:theme');
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-paper text-ink antialiased selection:bg-focus/20 selection:text-ink">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
